@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101820">
+<title>Sudan Network Map — Service Pulse</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/maplibre-gl.css">
+<script src="js/maplibre-gl.js" defer></script>
+<script src="js/pmtiles.js" defer></script>
+<script src="js/agent-rules.js" defer></script>
+<script src="js/location-rules.js" defer></script>
+<script src="js/map-rules.js" defer></script>
+<script src="js/maplibre-workspace.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<div id="mapWorkspace" hidden aria-label="Sudan agent network map workspace">
+  <div id="mapWorkspaceCanvas" role="application" aria-label="Interactive offline map of Sudan"></div>
+  <div class="ws-hover-tip" id="wsHoverTip" hidden></div>
+  <div class="ws-top-left">
+    <button class="ws-icon-btn" id="wsSearchBtn" type="button" title="Search agents" aria-label="Search agents" aria-expanded="false" aria-controls="wsSearchInput">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    </button>
+    <div class="ws-search-field">
+      <input id="wsSearchInput" type="search" name="ws-search" placeholder="Code, name, dealer, locality or state" autocomplete="off" role="combobox" aria-label="Search agents" aria-expanded="false" aria-controls="wsSearchResults" aria-autocomplete="list">
+      <div class="ws-search-results" id="wsSearchResults" role="listbox" aria-label="Agent search results" hidden></div>
+    </div>
+    <button class="ws-icon-btn" id="wsFilterBtn" type="button" title="Filter layers" aria-label="Filter layers" aria-expanded="false" aria-controls="wsFilterPanel">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M6 12h12M9 18h6"/></svg>
+    </button>
+    <button class="ws-text-btn" id="wsLoadCsv" type="button" title="Load agent network directory CSV (and optional Transactions CSV) from your device">Load CSV</button>
+    <input id="csvInput" type="file" accept=".csv" multiple hidden>
+    <div class="ws-filter-panel" id="wsFilterPanel" hidden>
+      <div class="ws-filter-group">
+        <div class="ws-filter-group-title">Points of interest</div>
+        <label><input type="checkbox" data-poi="Shops" checked> Shops</label>
+        <label><input type="checkbox" data-poi="Pharmacies" checked> Pharmacies</label>
+        <label><input type="checkbox" data-poi="Schools" checked> Schools &amp; education</label>
+        <label><input type="checkbox" data-poi="Banks" checked> Banks &amp; ATMs</label>
+        <label><input type="checkbox" data-poi="Restaurants" checked> Restaurants &amp; cafés</label>
+        <label><input type="checkbox" data-poi="Worship" checked> Places of worship</label>
+        <label><input type="checkbox" data-poi="Health" checked> Health</label>
+        <label><input type="checkbox" data-poi="Transport" checked> Transport</label>
+        <label><input type="checkbox" data-poi="Other" checked> Other</label>
+      </div>
+      <div class="ws-filter-group">
+        <div class="ws-filter-group-title">Agent / POS channels</div>
+        <label><input type="checkbox" data-channel="Dealer" checked> Dealer</label>
+        <label><input type="checkbox" data-channel="Dealer POS" checked> Dealer POS</label>
+        <label><input type="checkbox" data-channel="Independent POS" checked> Independent POS</label>
+        <label><input type="checkbox" data-channel="Merchant" checked> Merchant</label>
+        <label><input type="checkbox" data-channel="Franchise" checked> Franchise</label>
+      </div>
+      <div class="ws-filter-group">
+        <div class="ws-filter-group-title">Hierarchy</div>
+        <label class="ws-filter-select-label">Dealer / parent
+          <select id="wsFilterDealer" aria-label="Filter by dealer">
+            <option value="">All dealers</option>
+          </select>
+        </label>
+      </div>
+      <div class="ws-filter-group">
+        <div class="ws-filter-group-title">Status</div>
+        <label><input type="checkbox" data-status="inactive" checked> Show inactive</label>
+        <label><input type="checkbox" data-status="noTx" checked> Show no tx in period</label>
+        <label><input type="checkbox" data-status="blocked" checked> Show blocked txn wallet</label>
+      </div>
+      <div class="ws-filter-group">
+        <div class="ws-filter-group-title">Opportunities</div>
+        <label><input type="checkbox" id="wsCandidatesToggle"> Show candidate POIs (no active agent nearby)</label>
+        <label class="ws-filter-select-label">Radius
+          <select id="wsCandidatesRadius" aria-label="Candidate radius">
+            <option value="500">500 m</option>
+            <option value="1000" selected>1 km</option>
+            <option value="2000">2 km</option>
+          </select>
+        </label>
+      </div>
+      <div class="ws-filter-actions">
+        <button type="button" class="button button-quiet" id="wsFilterAll">All</button>
+        <button type="button" class="button button-quiet" id="wsFilterNone">None</button>
+      </div>
+    </div>
+  </div>
+  <div class="ws-top-right">
+    <button class="ws-icon-btn" id="wsClose" type="button" title="Back to top" aria-label="Close map">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+  </div>
+  <div class="ws-bottom-right">
+    <div class="ws-zoom-level" id="wsZoomLevel" aria-live="polite"></div>
+    <button class="ws-icon-btn" id="wsZoomIn" type="button" title="Zoom in" aria-label="Zoom in">+</button>
+    <button class="ws-icon-btn" id="wsZoomOut" type="button" title="Zoom out" aria-label="Zoom out">−</button>
+    <button class="ws-text-btn" id="wsReset" type="button" title="Reset view to Sudan" aria-label="Reset view to Sudan">Sudan</button>
+  </div>
+  <div class="ws-bottom-left">
+    <div class="ws-legend" id="wsLegend" aria-label="Map legend"></div>
+    <div class="ws-attribution" id="wsAttribution"></div>
+  </div>
+  <div class="ws-info-card" id="wsInfoCard" hidden aria-live="polite"></div>
+  <div class="ws-notice" id="wsNotice" hidden role="status"></div>
+</div>
+</body>
+</html>

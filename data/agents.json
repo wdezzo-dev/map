@@ -1,0 +1,1156 @@
+{
+ "agents": [
+  {
+   "code": "30771154818",
+   "name": "Al Baraka Services",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "South Kordofan",
+   "locality": "كادوقلي",
+   "latitude": 11.009062,
+   "longitude": 29.727131,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000567",
+   "name": "Al Baraka Trading",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "South Kordofan",
+   "locality": "كادوقلي",
+   "latitude": 11.030635,
+   "longitude": 29.730944,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6099559",
+   "name": "Al Rawad Electronics",
+   "entityType": "Merchant",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "South Kordofan",
+   "locality": "كادوقلي",
+   "latitude": 11.0311,
+   "longitude": 29.707767,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "3008265",
+   "name": "Al Najma Market",
+   "entityType": "DSA",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Blue Nile",
+   "locality": "الدمازين",
+   "latitude": 11.769858,
+   "longitude": 34.360271,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000150",
+   "name": "Al Nile Electronics",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Blue Nile",
+   "locality": "الدمازين",
+   "latitude": 11.794803,
+   "longitude": 34.367568,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000308",
+   "name": "Al Manara Trading",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Blue Nile",
+   "locality": "الدمازين",
+   "latitude": 11.813315,
+   "longitude": 34.367971,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6099864",
+   "name": "Al Wafaq Store",
+   "entityType": "Merchant",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "South Darfur",
+   "locality": "نيالا",
+   "latitude": 12.032624,
+   "longitude": 24.898736,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "3032144",
+   "name": "Al Wafaq Trading",
+   "entityType": "DSA",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "South Darfur",
+   "locality": "نيالا",
+   "latitude": 12.033479,
+   "longitude": 24.887357,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "9904",
+   "name": "Al Nile Market",
+   "entityType": "Franchise",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "South Darfur",
+   "locality": "نيالا",
+   "latitude": 12.055306,
+   "longitude": 24.878579,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "3085830",
+   "name": "Al Yusr Market",
+   "entityType": "DSA",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "South Darfur",
+   "locality": "نيالا",
+   "latitude": 12.064955,
+   "longitude": 24.899728,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6099460",
+   "name": "Al Waha Trading",
+   "entityType": "Merchant",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "White Nile",
+   "locality": "كوستي",
+   "latitude": 13.1436,
+   "longitude": 32.65587,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6099169",
+   "name": "Al Sudan Services",
+   "entityType": "Merchant",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "North Kordofan",
+   "locality": "الأبيض",
+   "latitude": 13.173405,
+   "longitude": 30.215127,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "3044149",
+   "name": "Al Yusr Services",
+   "entityType": "DSA",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "White Nile",
+   "locality": "كوستي",
+   "latitude": 13.177692,
+   "longitude": 32.681638,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "9972",
+   "name": "Al Amal Store",
+   "entityType": "Franchise",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "North Kordofan",
+   "locality": "الأبيض",
+   "latitude": 13.191802,
+   "longitude": 30.201931,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "9951",
+   "name": "Al Najma Electronics",
+   "entityType": "Franchise",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "North Kordofan",
+   "locality": "الأبيض",
+   "latitude": 13.197102,
+   "longitude": 30.228502,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000703",
+   "name": "Al Nile Electronics",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "North Kordofan",
+   "locality": "الأبيض",
+   "latitude": 13.199837,
+   "longitude": 30.227491,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "9973",
+   "name": "Al Fajr Services",
+   "entityType": "Franchise",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active Pending",
+   "state": "West Darfur",
+   "locality": "الجنينة",
+   "latitude": 13.428489,
+   "longitude": 22.453048,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000852",
+   "name": "Al Safa Store",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active Pending",
+   "state": "West Darfur",
+   "locality": "الجنينة",
+   "latitude": 13.430893,
+   "longitude": 22.450108,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "3013907",
+   "name": "Al Najma Services",
+   "entityType": "DSA",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "West Darfur",
+   "locality": "الجنينة",
+   "latitude": 13.453608,
+   "longitude": 22.439793,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "30583187775",
+   "name": "Al Wafaq Store",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "West Darfur",
+   "locality": "الجنينة",
+   "latitude": 13.453831,
+   "longitude": 22.461797,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000495",
+   "name": "Al Manara Store",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Sennar",
+   "locality": "سنار",
+   "latitude": 13.542674,
+   "longitude": 33.576543,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6099790",
+   "name": "Al Rawad Trading",
+   "entityType": "Merchant",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Sennar",
+   "locality": "سنار",
+   "latitude": 13.559132,
+   "longitude": 33.624005,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "30770638462",
+   "name": "Al Sudan Services",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "North Darfur",
+   "locality": "الفاشر",
+   "latitude": 13.611527,
+   "longitude": 25.336513,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "30388436359",
+   "name": "Al Mustaqbal Market",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "North Darfur",
+   "locality": "الفاشر",
+   "latitude": 13.618079,
+   "longitude": 25.341973,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6099059",
+   "name": "Al Rawad Center",
+   "entityType": "Merchant",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "North Darfur",
+   "locality": "الفاشر",
+   "latitude": 13.643993,
+   "longitude": 25.373319,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "3062423",
+   "name": "Al Rawad Center",
+   "entityType": "DSA",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Gedaref",
+   "locality": "القضارف",
+   "latitude": 14.01043,
+   "longitude": 35.393276,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "9952",
+   "name": "Al Rawad Store",
+   "entityType": "Franchise",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active Pending",
+   "state": "Gedaref",
+   "locality": "القضارف",
+   "latitude": 14.027058,
+   "longitude": 35.383481,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6099569",
+   "name": "Al Nile Market",
+   "entityType": "Merchant",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active Pending",
+   "state": "Gedaref",
+   "locality": "القضارف",
+   "latitude": 14.042209,
+   "longitude": 35.404023,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "3061257",
+   "name": "Al Najma Center",
+   "entityType": "DSA",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Gedaref",
+   "locality": "القضارف",
+   "latitude": 14.045249,
+   "longitude": 35.404571,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "3050389",
+   "name": "Al Fajr Market",
+   "entityType": "DSA",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Gezira",
+   "locality": "ود مدني",
+   "latitude": 14.376635,
+   "longitude": 33.507481,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000291",
+   "name": "Al Amal Center",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Kassala",
+   "locality": "كسلا",
+   "latitude": 15.425825,
+   "longitude": 36.396682,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6099714",
+   "name": "Al Baraka Services",
+   "entityType": "Merchant",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Kassala",
+   "locality": "كسلا",
+   "latitude": 15.437976,
+   "longitude": 36.391811,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6099515",
+   "name": "Al Wafaq Market",
+   "entityType": "Merchant",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Kassala",
+   "locality": "كسلا",
+   "latitude": 15.462155,
+   "longitude": 36.399793,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "9944",
+   "name": "Al Rayan Store",
+   "entityType": "Franchise",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Khartoum",
+   "locality": "الخرطوم",
+   "latitude": 15.476432,
+   "longitude": 32.583858,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000481",
+   "name": "Al Manara Services",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Khartoum",
+   "locality": "الخرطوم",
+   "latitude": 15.493391,
+   "longitude": 32.57933,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "9935",
+   "name": "Al Waha Services",
+   "entityType": "Franchise",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active Pending",
+   "state": "Khartoum",
+   "locality": "الخرطوم",
+   "latitude": 15.497723,
+   "longitude": 32.579817,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000111",
+   "name": "Al Safa Center",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Khartoum",
+   "locality": "الخرطوم",
+   "latitude": 15.506834,
+   "longitude": 32.537047,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000426",
+   "name": "Al Yusr Services",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active Pending",
+   "state": "Khartoum",
+   "locality": "الخرطوم",
+   "latitude": 15.510884,
+   "longitude": 32.583025,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "3050693",
+   "name": "Al Rayan Market",
+   "entityType": "DSA",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active Pending",
+   "state": "Khartoum",
+   "locality": "الخرطوم",
+   "latitude": 15.513253,
+   "longitude": 32.575076,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "30139662533",
+   "name": "Al Najma Market",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Khartoum",
+   "locality": "الخرطوم",
+   "latitude": 15.521387,
+   "longitude": 32.539992,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000254",
+   "name": "Al Amal Market",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Khartoum",
+   "locality": "أم درمان",
+   "latitude": 15.626298,
+   "longitude": 32.491249,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "9954",
+   "name": "Al Waha Electronics",
+   "entityType": "Franchise",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "River Nile",
+   "locality": "عطبرة",
+   "latitude": 17.719007,
+   "longitude": 34.008307,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6000316",
+   "name": "Al Wafaq Store",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Northern",
+   "locality": "دنقلا",
+   "latitude": 19.151699,
+   "longitude": 30.503854,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "9941",
+   "name": "Al Safa Center",
+   "entityType": "Franchise",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active Pending",
+   "state": "Northern",
+   "locality": "دنقلا",
+   "latitude": 19.164777,
+   "longitude": 30.467147,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "6099589",
+   "name": "Al Rawad Services",
+   "entityType": "Merchant",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Northern",
+   "locality": "دنقلا",
+   "latitude": 19.180099,
+   "longitude": 30.50103,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "30711577449",
+   "name": "Al Nile Market",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Northern",
+   "locality": "دنقلا",
+   "latitude": 19.188608,
+   "longitude": 30.464619,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "3000819",
+   "name": "Al Yusr Store",
+   "entityType": "DSA",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active Pending",
+   "state": "Northern",
+   "locality": "دنقلا",
+   "latitude": 19.190973,
+   "longitude": 30.501588,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "30680136045",
+   "name": "Al Manara Store",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Red Sea",
+   "locality": "بورتسودان",
+   "latitude": 19.593742,
+   "longitude": 37.207599,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "9949",
+   "name": "Al Baraka Electronics",
+   "entityType": "Franchise",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active",
+   "state": "Red Sea",
+   "locality": "بورتسودان",
+   "latitude": 19.597606,
+   "longitude": 37.192221,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  },
+  {
+   "code": "30860166936",
+   "name": "Al Safa Store",
+   "entityType": "POS",
+   "parentDealer": "",
+   "parentFranchise": "",
+   "networkStatus": "Active Pending",
+   "state": "Red Sea",
+   "locality": "بورتسودان",
+   "latitude": 19.629521,
+   "longitude": 37.223313,
+   "txnWallet": {
+    "id": "",
+    "status": "",
+    "balance": 0
+   }
+  }
+ ],
+ "daily": [
+  {
+   "agentCode": "3000819",
+   "date": "2026-11-15",
+   "count": 63508.0,
+   "value": 82544000.99999996
+  },
+  {
+   "agentCode": "3008265",
+   "date": "2026-11-15",
+   "count": 63146.0,
+   "value": 76845676.70999998
+  },
+  {
+   "agentCode": "3013907",
+   "date": "2026-11-16",
+   "count": 53761.0,
+   "value": 69453515.14
+  },
+  {
+   "agentCode": "30139662533",
+   "date": "2026-11-16",
+   "count": 53118.0,
+   "value": 65231679.009999976
+  },
+  {
+   "agentCode": "3032144",
+   "date": "2026-11-15",
+   "count": 65626.0,
+   "value": 76412862.71999998
+  },
+  {
+   "agentCode": "30388436359",
+   "date": "2026-11-15",
+   "count": 68649.0,
+   "value": 84283895.46000004
+  },
+  {
+   "agentCode": "3044149",
+   "date": "2026-11-16",
+   "count": 56025.0,
+   "value": 65129281.49999997
+  },
+  {
+   "agentCode": "3050389",
+   "date": "2026-11-16",
+   "count": 63116.0,
+   "value": 83978365.76999998
+  },
+  {
+   "agentCode": "3050693",
+   "date": "2026-11-15",
+   "count": 67109.0,
+   "value": 83766420.90999988
+  },
+  {
+   "agentCode": "30583187775",
+   "date": "2026-11-15",
+   "count": 64082.0,
+   "value": 83127783.46000002
+  },
+  {
+   "agentCode": "3061257",
+   "date": "2026-11-16",
+   "count": 64323.0,
+   "value": 77892152.61999996
+  },
+  {
+   "agentCode": "3062423",
+   "date": "2026-11-16",
+   "count": 56873.0,
+   "value": 69541274.71999998
+  },
+  {
+   "agentCode": "30680136045",
+   "date": "2026-11-15",
+   "count": 55947.0,
+   "value": 67961993.65999998
+  },
+  {
+   "agentCode": "30711577449",
+   "date": "2026-11-15",
+   "count": 73568.0,
+   "value": 80425913.58999999
+  },
+  {
+   "agentCode": "30770638462",
+   "date": "2026-11-16",
+   "count": 56567.0,
+   "value": 64138181.19000001
+  },
+  {
+   "agentCode": "30771154818",
+   "date": "2026-11-15",
+   "count": 66344.0,
+   "value": 85671105.24999999
+  },
+  {
+   "agentCode": "3085830",
+   "date": "2026-11-15",
+   "count": 64732.0,
+   "value": 80289406.47999999
+  },
+  {
+   "agentCode": "30860166936",
+   "date": "2026-11-14",
+   "count": 56066.0,
+   "value": 71301766.59999996
+  },
+  {
+   "agentCode": "6000111",
+   "date": "2026-11-16",
+   "count": 67492.0,
+   "value": 79349624.79000002
+  },
+  {
+   "agentCode": "6000150",
+   "date": "2026-11-14",
+   "count": 62363.0,
+   "value": 78160900.57999998
+  },
+  {
+   "agentCode": "6000254",
+   "date": "2026-11-16",
+   "count": 93821.0,
+   "value": 122001916.53999996
+  },
+  {
+   "agentCode": "6000291",
+   "date": "2026-11-15",
+   "count": 54236.0,
+   "value": 68389391.5
+  },
+  {
+   "agentCode": "6000308",
+   "date": "2026-11-16",
+   "count": 63750.0,
+   "value": 81740385.07999997
+  },
+  {
+   "agentCode": "6000316",
+   "date": "2026-11-16",
+   "count": 54275.0,
+   "value": 67327322.07000001
+  },
+  {
+   "agentCode": "6000426",
+   "date": "2026-11-16",
+   "count": 76448.0,
+   "value": 91119906.33999999
+  },
+  {
+   "agentCode": "6000481",
+   "date": "2026-11-16",
+   "count": 348603.0,
+   "value": 420006937.89000064
+  },
+  {
+   "agentCode": "6000495",
+   "date": "2026-11-16",
+   "count": 67537.0,
+   "value": 85448168.47999999
+  },
+  {
+   "agentCode": "6000567",
+   "date": "2026-11-16",
+   "count": 75486.0,
+   "value": 95241868.50000006
+  },
+  {
+   "agentCode": "6000703",
+   "date": "2026-11-16",
+   "count": 51873.0,
+   "value": 66572330.49
+  },
+  {
+   "agentCode": "6000852",
+   "date": "2026-11-16",
+   "count": 343018.0,
+   "value": 423253552.6700004
+  },
+  {
+   "agentCode": "6099059",
+   "date": "2026-11-16",
+   "count": 72420.0,
+   "value": 89912496.62999997
+  },
+  {
+   "agentCode": "6099169",
+   "date": "2026-11-16",
+   "count": 68941.0,
+   "value": 84265926.39000005
+  },
+  {
+   "agentCode": "6099460",
+   "date": "2026-11-16",
+   "count": 49814.0,
+   "value": 62586974.79000003
+  },
+  {
+   "agentCode": "6099515",
+   "date": "2026-11-16",
+   "count": 74059.0,
+   "value": 88188682.76000004
+  },
+  {
+   "agentCode": "6099559",
+   "date": "2026-11-16",
+   "count": 343547.0,
+   "value": 410159986.43999934
+  },
+  {
+   "agentCode": "6099569",
+   "date": "2026-11-16",
+   "count": 66590.0,
+   "value": 84427925.45999995
+  },
+  {
+   "agentCode": "6099589",
+   "date": "2026-11-16",
+   "count": 63998.0,
+   "value": 80099068.94000004
+  },
+  {
+   "agentCode": "6099714",
+   "date": "2026-11-15",
+   "count": 62085.0,
+   "value": 69566296.27
+  },
+  {
+   "agentCode": "6099790",
+   "date": "2026-11-16",
+   "count": 80169.0,
+   "value": 101838118.52000009
+  },
+  {
+   "agentCode": "6099864",
+   "date": "2026-11-16",
+   "count": 70911.0,
+   "value": 82905404.03999995
+  },
+  {
+   "agentCode": "9904",
+   "date": "2026-11-16",
+   "count": 54047.0,
+   "value": 59845020.15999998
+  },
+  {
+   "agentCode": "9935",
+   "date": "2026-11-16",
+   "count": 76484.0,
+   "value": 95349161.92999999
+  },
+  {
+   "agentCode": "9941",
+   "date": "2026-11-16",
+   "count": 68051.0,
+   "value": 84944655.09999992
+  },
+  {
+   "agentCode": "9944",
+   "date": "2026-11-15",
+   "count": 56213.0,
+   "value": 66448257.19000002
+  },
+  {
+   "agentCode": "9949",
+   "date": "2026-11-15",
+   "count": 56493.0,
+   "value": 66605796.15000003
+  },
+  {
+   "agentCode": "9951",
+   "date": "2026-11-16",
+   "count": 72918.0,
+   "value": 89925202.97999999
+  },
+  {
+   "agentCode": "9952",
+   "date": "2026-11-16",
+   "count": 63154.0,
+   "value": 68977398.61
+  },
+  {
+   "agentCode": "9954",
+   "date": "2026-11-16",
+   "count": 66328.0,
+   "value": 77889959.96000001
+  },
+  {
+   "agentCode": "9972",
+   "date": "2026-11-15",
+   "count": 55801.0,
+   "value": 67989047.61000004
+  },
+  {
+   "agentCode": "9973",
+   "date": "2026-11-16",
+   "count": 70829.0,
+   "value": 87032520.49999997
+  }
+ ]
+}
