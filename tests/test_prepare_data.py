@@ -100,5 +100,29 @@ class TestPrepareData(unittest.TestCase):
             self.assertEqual(daily[code]["date"], t["date"])
 
 
+    def test_zero_and_out_of_range_coordinates_skipped(self):
+        import tempfile as _tf
+        with _tf.TemporaryDirectory() as td:
+            td = pathlib.Path(td)
+            directory = td / "directory.csv"
+            directory.write_text(
+                "shortcode,Agent / Office Name,Latitude,Longitude,State,Entity Type,Network Status\n"
+                "8001,Valid Shop,15.5,32.5,ولاية الخرطوم,POS,Active\n"
+                "8002,Zero Zero,0,0,ولاية الخرطوم,POS,Active\n"
+                "8003,Too Far,999,32.5,ولاية الخرطوم,POS,Active\n",
+                encoding="utf-8")
+            transactions = td / "transactions.csv"
+            transactions.write_text("shortcode,event_dt,Transactions Count,Transactions Amount\n8001,2026-11-01,3,100\n", encoding="utf-8")
+            out = td / "agents.json"
+            result = subprocess.run(
+                [sys.executable, str(ROOT / "tools" / "prepare_data.py"),
+                 "--directory", str(directory), "--transactions", str(transactions),
+                 "--geojson", str(GEOJSON), "--out", str(out)],
+                capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            data = json.loads(out.read_text(encoding="utf-8"))
+            self.assertEqual([a["code"] for a in data["agents"]], ["8001"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -35,6 +35,18 @@ class TestSiteChecksums(unittest.TestCase):
             self.assertNotIn("/data/maps", text, str(rel))
             self.assertNotIn("pmtiles:///", text, str(rel))
 
+    def test_no_csv_in_published_tree(self):
+        # A directory CSV in the published root would be served publicly by
+        # GitHub Pages (owner names, phones). CSVs must never be published:
+        # neither on disk in the published tree nor tracked by git.
+        on_disk = [str(rel) for rel, _ in published_files() if rel.suffix == ".csv"]
+        self.assertEqual(on_disk, [], f"CSV files in published tree: {on_disk}")
+        import subprocess
+        tracked = subprocess.run(
+            ["git", "ls-files", "*.csv"], cwd=ROOT,
+            capture_output=True, text=True, encoding="utf-8", errors="ignore").stdout.strip()
+        self.assertEqual(tracked, "", f"tracked CSVs: {tracked}")
+
     def test_no_personal_data_in_published_files(self):
         for rel, path in published_files():
             if path.suffix not in TEXT_SUFFIXES:

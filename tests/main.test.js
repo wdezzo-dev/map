@@ -99,4 +99,25 @@ check('agentsFromRows normalizes, canonicalizes, drops missing coordinates', () 
   assert.strictEqual(result.agents[0].locality, 'Omdurman');
 });
 
+check('agentsFromRows drops (0,0) and out-of-range coordinates', () => {
+  const rows = [
+    { shortcode: '7001', 'Agent / Office Name': 'Zero Zero', Latitude: '0', Longitude: '0', State: 'ولاية الخرطوم', 'Entity Type': 'POS', 'Network Status': 'Active' },
+    { shortcode: '7002', 'Agent / Office Name': 'Too Far North', Latitude: '999', Longitude: '32.5', State: 'ولاية الخرطوم', 'Entity Type': 'POS', 'Network Status': 'Active' },
+    { shortcode: '7003', 'Agent / Office Name': 'Edge Valid', Latitude: '21.0', Longitude: '38.0', State: 'ولاية الخرطوم', 'Entity Type': 'POS', 'Network Status': 'Active' }
+  ];
+  const result = Glue.agentsFromRows(rows, lookup);
+  assert.strictEqual(result.agents.length, 1);
+  assert.strictEqual(result.dropped, 2);
+  assert.strictEqual(result.agents[0].code, '7003');
+});
+
+check('makeBasemapErrorHandler shows the notice exactly once', () => {
+  const shown = [];
+  const handler = Glue.makeBasemapErrorHandler(function (msg, ms) { shown.push([msg, ms]); });
+  handler(new Error('tile fail'));
+  handler(new Error('tile fail again'));
+  assert.strictEqual(shown.length, 1);
+  assert.ok(/Basemap/.test(shown[0][0]), shown[0][0]);
+});
+
 console.log(`all ${passed} checks passed`);

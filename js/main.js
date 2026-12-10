@@ -255,9 +255,13 @@
     var dropped = 0;
     (Array.isArray(rows) ? rows : []).forEach(function (row) {
       var agent = rules && typeof rules.normalizeAgent === 'function' ? rules.normalizeAgent(row) : row;
-      if (!agent || (agent.latitude == null && agent.lat == null) || (agent.longitude == null && agent.lng == null)
-          || !Number.isFinite(Number(agent.latitude != null ? agent.latitude : agent.lat))
-          || !Number.isFinite(Number(agent.longitude != null ? agent.longitude : agent.lng))) {
+      var lat = agent && agent.latitude != null ? agent.latitude : (agent && agent.lat);
+      var lng = agent && agent.longitude != null ? agent.longitude : (agent && agent.lng);
+      var latNum = lat == null ? NaN : Number(lat);
+      var lngNum = lng == null ? NaN : Number(lng);
+      if (!agent || !Number.isFinite(latNum) || !Number.isFinite(lngNum)
+          || (latNum === 0 && lngNum === 0)
+          || Math.abs(latNum) > 90 || Math.abs(lngNum) > 180) {
         dropped += 1;
         return;
       }
@@ -290,12 +294,24 @@
 
   /* ---- browser wiring ---- */
 
+  var noticeTimer = null;
   function showNotice(message, ms) {
     var notice = document.getElementById('wsNotice');
     if (!notice) return;
     notice.textContent = message;
     notice.hidden = false;
-    window.setTimeout(function () { notice.hidden = true; }, ms || 6000);
+    if (noticeTimer) window.clearTimeout(noticeTimer);
+    noticeTimer = window.setTimeout(function () { notice.hidden = true; }, ms || 6000);
+  }
+
+  /* MapLibre fires 'error' per failed tile; surface that once, not per tile. */
+  function makeBasemapErrorHandler(onShow) {
+    var shown = false;
+    return function () {
+      if (shown) return;
+      shown = true;
+      onShow('Basemap tiles are unavailable right now (OpenFreeMap). Check your connection — streets and buildings may be missing, but agents and POIs still show.', 12000);
+    };
   }
 
   function fetchJson(url) {
@@ -320,7 +336,6 @@
     Promise.all([geoPromise, builtInPromise]).then(function (results) {
       var lookup = buildLookup(results[0]);
       var builtIn = results[1];
-      if (builtIn.failed) showNotice('Built-in data unavailable — use Load CSV.', 9000);
       var ctx = computeMetrics(builtIn.agents, builtIn.daily, lookup);
       workspace.open({
         agents: ctx.agents,
@@ -328,8 +343,12 @@
         metrics: ctx.metrics,
         lookup: ctx.lookup,
         daily: ctx.daily,
-        onClose: function () { window.scrollTo({ top: 0 }); }
+        onClose: function () { window.scrollTo({ top: 0 }); },
+        onError: makeBasemapErrorHandler(function (msg, ms) { showNotice(msg, ms); })
       });
+      /* After open(): workspace.update() hides #wsNotice, so any earlier
+         notice would never be seen. */
+      if (builtIn.failed) showNotice('Built-in data unavailable — use Load CSV.', 9000);
       window.requestAnimationFrame(function () { workspace.resize(); });
 
       var loadBtn = document.getElementById('wsLoadCsv');
@@ -374,6 +393,7 @@
     aggregateTransactions: aggregateTransactions,
     agentsFromRows: agentsFromRows,
     loadCsvFiles: loadCsvFiles,
+    makeBasemapErrorHandler: makeBasemapErrorHandler,
     classifyCsv: classifyCsv,
     normKey: normKey,
     normArabic: normArabic

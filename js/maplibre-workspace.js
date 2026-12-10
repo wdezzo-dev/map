@@ -248,7 +248,7 @@
     if (!map.getLayer('agents-cluster-count')) {
       map.addLayer({
         id: 'agents-cluster-count', type: 'symbol', source: 'agents', filter: ['has', 'point_count'],
-        layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': ['noto_sans_regular'], 'text-size': 12 },
+        layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': ['Noto Sans Regular'], 'text-size': 12 },
         paint: { 'text-color': '#ffffff' }
       });
     }
@@ -785,6 +785,7 @@
     });
     map.on('zoomend', updateZoomLevel);
     map.on('moveend', updateZoomLevel);
+    map.on('error', function (e) { if (typeof options.onError === 'function') { try { options.onError(e); } catch (err) { /* ignore */ } } });
     return true;
   }
 

@@ -116,7 +116,7 @@ def load_agents(directory_csv, shape_names):
                 continue
             lat = to_float(pick(row, ["latitude", "Latitude"]))
             lng = to_float(pick(row, ["longitude", "Longitude"]))
-            if lat is None or lng is None:
+            if lat is None or lng is None or (lat == 0 and lng == 0) or abs(lat) > 90 or abs(lng) > 180:
                 skipped += 1
                 continue
             agents.append({

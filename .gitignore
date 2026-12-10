@@ -1,3 +1,5 @@
 .superpowers/
 __pycache__/
 *.pyc
+# Never publish agent CSVs (owner names, phones) from the Pages tree.
+*.csv
